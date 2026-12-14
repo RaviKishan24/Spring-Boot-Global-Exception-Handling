@@ -1,0 +1,21 @@
+package com.ravi.GlobalException.dto;
+
+
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.LocalDateTime;
+
+@Getter
+@Setter
+public class UpdateStudentResponseDto {
+    private Long id;
+    private String name;
+    private int age;
+    private String email;
+    private int rollNo;
+    private String subject;
+    private String message;
+    private LocalDateTime updatedAt;
+
+}
